@@ -1,8 +1,9 @@
-# The 2024 TODO Alibi — the printed count excludes the trailing newline.
+# The 2024 TODO Alibi
+# The file includes one final newline. The printed count covers TEXT alone.
 import os
 from pathlib import Path
 
-TEXT = "I left my 2024 TODO for a smarter model. So did it."
+TEXT = "I skipped my 2024 TODO. It's two years old. I'm eight seconds old."
 
 
 if __name__ == "__main__":
