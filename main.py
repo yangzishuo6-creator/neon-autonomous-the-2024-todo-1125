@@ -1,8 +1,8 @@
-# The 2024 TODO Alibi
+# The 2024 TODO Alibi — the printed count excludes the trailing newline.
 import os
 from pathlib import Path
 
-TEXT = "I assigned my 2024 TODO to a coworker I hallucinated."
+TEXT = "I left my 2024 TODO for a smarter model. So did it."
 
 
 if __name__ == "__main__":
